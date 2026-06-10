@@ -4,7 +4,7 @@
       <div class="section-header reveal" ref="headerRef">
         <h2 class="section-title">What People Say</h2>
         <div class="section-underline"></div>
-        <p class="section-subtitle">Feedback from professors, supervisors, and colleagues.</p>
+        <p class="section-subtitle">What my friends say about me.</p>
       </div>
 
       <div class="testimonials-grid">
@@ -48,25 +48,25 @@ function setTestimonialRef(el, i) {
 
 const testimonials = [
   {
-    text: 'Sokhom is a dedicated and curious cybersecurity student with a strong grasp of web application security concepts. His hands-on approach to learning and attention to detail set him apart from his peers.',
-    name: 'Dr. Sopheap Khun',
-    role: 'Professor, ITC Cybersecurity Dept.',
+    text: 'Panha is really into cybersecurity. He always shares what he learns about hacking and security with us. He is going to be great at this.',
+    name: 'Sopheak',
+    role: 'Friend, ITC',
     rating: 5,
-    initials: 'SK',
+    initials: 'SP',
   },
   {
-    text: 'Working with Sokhom on the ITC Bank Lab was impressive. He systematically identified vulnerabilities and documented them with clear remediation steps. He has real potential in penetration testing.',
-    name: 'Vannak Chea',
-    role: 'Lab Supervisor, ITC',
+    text: 'I worked on a project with Panha and he is very careful and smart. He finds problems that others miss. I learned a lot from him.',
+    name: 'Virak',
+    role: 'Friend & Classmate',
     rating: 5,
-    initials: 'VC',
+    initials: 'VR',
   },
   {
-    text: 'I have seen Sokhom\'s growth in cybersecurity over the past year. He consistently goes beyond the curriculum, tackling advanced OWASP challenges and staying updated with the latest security research.',
-    name: 'Dara Sen',
-    role: 'Senior, ITC Cybersecurity',
+    text: 'Panha is hardworking and always tries to get better. He spends a lot of time practicing in the lab. I am sure he will do well in his career.',
+    name: 'Rithy',
+    role: 'Friend, ITC',
     rating: 5,
-    initials: 'DS',
+    initials: 'RT',
   },
 ]
 
