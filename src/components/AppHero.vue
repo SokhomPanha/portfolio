@@ -17,7 +17,7 @@
       <p class="hero-subtitle">Passionate about ethical hacking, web application security, and identifying vulnerabilities to help strengthen defenses</p>
       <div class="hero-actions">
         <a href="#portfolio" class="btn btn-primary">View My Work</a>
-        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        <a href="/cv.html" target="_blank" class="btn btn-secondary">Download CV</a>
       </div>
       <div class="hero-scroll">
         <div class="hero-scroll-inner">

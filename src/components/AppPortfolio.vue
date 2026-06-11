@@ -55,6 +55,7 @@ import itcBankImg from '../assets/ITC-bank.png'
 import juiceShopImg from '../assets/JuiceShop.png'
 import portfolioImg from '../assets/Portfolio.png'
 import comicStoreImg from '../assets/ComicStore.png'
+import nearmeSocialImg from '../assets/Nearme_Social.png'
 
 const { observe } = useScrollReveal()
 const activeFilter = ref('all')
@@ -107,6 +108,14 @@ const items = ref([
     title: 'Portfolio Website',
     description: 'Built this responsive portfolio using Vue.js frontend with NestJS backend. Features scroll animations, typing effect, and contact API.',
     image: portfolioImg,
+    category: 'fullstack',
+    link: '#',
+  },
+  {
+    id: 5,
+    title: 'Nearme Social',
+    description: 'A social media platform built with Vue.js and NestJS that lets you connect with people near you. Share posts, interact with your community, and discover new connections in your area.',
+    image: nearmeSocialImg,
     category: 'fullstack',
     link: '#',
   },
