@@ -169,21 +169,23 @@
       font-weight: 700;
     }
     .soft-skills-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 40px;
       list-style: none;
-      padding-left: 0;
+      padding: 0;
+      margin: 0;
     }
     .soft-skills-list li {
       font-size: 13px;
-      padding-left: 16px;
+      padding-left: 20px;
       position: relative;
+      line-height: 1.5;
     }
     .soft-skills-list li::before {
       content: '\2022';
       position: absolute;
-      left: 0;
+      left: 4px;
       color: var(--primary);
       font-weight: 700;
     }
@@ -334,12 +336,12 @@
       </div>
 
       <div class="section">
-        <div class="section-title">Soft Skills</div>
+        <div class="section-title">Skills</div>
         <ul class="soft-skills-list">
-          <li>Analytical problem-solving and logical thinking</li>
-          <li>Eagerness to learn and adapt to new security challenges</li>
-          <li>Attention to detail in identifying security gaps</li>
-          <li>Team collaboration and communication in English and Khmer</li>
+          <li>Strong Communication and Interpersonal Skills</li>
+          <li>Good at Teamwork and Collaboration Skills</li>
+          <li>Highly Adaptable and Quick Learner</li>
+          <li>Effective Time Management and Organization Skills</li>
         </ul>
       </div>
 
