@@ -44,16 +44,16 @@ const labs = [
     <div class="wrap">
       <section id="experience" class="section split"><h2>Professional<br> experience</h2><article>
         <p class="eyebrow">July 6–30, 2026</p><h3>Network Security &amp; Penetration Testing Intern</h3><p class="org">Proxy Solution Co., Ltd.</p>
-        <p>Internship project: <a href="#wireless-project">Secure Wireless Network and Wi-Fi Hotspot Automation</a>.</p>
+        <p>I independently completed <a href="#wireless-project">Secure Wireless Network and Wi-Fi Hotspot Automation</a> during this internship.</p>
         <ul><li v-for="d in duties" :key="d">{{ d }}</li></ul>
         <a class="text-link" href="/evidence/proxy-internship.jpg">View internship completion certificate ↗</a>
       </article></section>
       <section id="portfolio" class="section"><h2>Featured projects</h2><p><a class="text-link" href="#development">Browse development projects ↓</a></p>
         <div class="projects">
           <article class="project" id="wireless-project"><div class="art wireless" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-            <p class="eyebrow">Proxy Solution internship</p><h3>Secure Wireless Network and Wi-Fi Hotspot Automation</h3>
-            <p>A networking project combining FortiGate firewall policies with MikroTik Hotspot access.</p>
-            <details><summary>My contribution</summary><p>Worked on wireless access and hotspot automation in a simulated EVE-NG environment.</p></details>
+            <p class="eyebrow">Solo internship project · Proxy Solution</p><h3>Secure Wireless Network and Wi-Fi Hotspot Automation</h3>
+            <p>I built this project independently during my internship at Proxy Solution Co., Ltd.</p>
+            <details><summary>Technical details</summary><p>I combined FortiGate firewall policies with MikroTik Hotspot access in an EVE-NG simulation.</p></details>
           </article>
           <article class="project"><div class="art matching" aria-hidden="true">K<span>—</span>ID</div>
             <p class="eyebrow">API design &amp; testing</p><h3>K-ID — Khmer Name Matching Service</h3>
