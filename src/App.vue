@@ -42,13 +42,14 @@ const labs = [
     <div class="wrap">
       <section id="experience" class="section split"><h2>Professional<br> experience</h2><article>
         <p class="eyebrow">July 6–30, 2026</p><h3>Network Security &amp; Penetration Testing Intern</h3><p class="org">Proxy Solution Co., Ltd.</p>
+        <p>Internship project: <a href="#wireless-project">Secure Wireless Network and Wi-Fi Hotspot Automation</a>.</p>
         <ul><li v-for="d in duties" :key="d">{{ d }}</li></ul>
         <a class="text-link" href="/evidence/proxy-internship.jpg">View internship completion certificate ↗</a>
       </article></section>
       <section id="portfolio" class="section"><h2>Featured projects</h2>
         <div class="projects">
-          <article class="project"><div class="art wireless" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-            <p class="eyebrow">Networking</p><h3>Secure Wireless Network and Wi-Fi Hotspot Automation</h3>
+          <article class="project" id="wireless-project"><div class="art wireless" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="eyebrow">Proxy Solution internship</p><h3>Secure Wireless Network and Wi-Fi Hotspot Automation</h3>
             <p>A networking project combining FortiGate firewall policies with MikroTik Hotspot access.</p>
             <details><summary>My contribution</summary><p>Worked on wireless access and hotspot automation in a simulated EVE-NG environment.</p></details>
           </article>
