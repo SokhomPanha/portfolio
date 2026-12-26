@@ -50,7 +50,7 @@ function setTimelineRef(el, i) {
 const experiences = [
   {
     period: '2023 - Present',
-    role: 'Cybersecurity Student (Year 4 of 5)',
+    role: 'Cybersecurity Student (Year 5 of 5)',
     company: 'Institute of Technology of Cambodia (ITC)',
     description: 'Specializing in Cybersecurity within the Computer Science program. Studying network security, ethical hacking, cryptography, and secure software development. Maintaining strong academic performance while pursuing hands-on security labs.',
     tags: ['Network Security', 'Ethical Hacking', 'Cryptography', 'Web Security'],

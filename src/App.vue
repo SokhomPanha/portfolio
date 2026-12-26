@@ -36,7 +36,7 @@ const labs = [
     <section class="hero" id="hero"><div class="wrap intro" id="about">
       <div><p class="eyebrow"><span class="dot"></span> Cybersecurity portfolio</p>
         <h1>Sokhom <em>Panha</em></h1>
-        <p class="lede">Cybersecurity student with practical experience in network security, firewall configuration, and web application testing.</p>
+        <p class="lede">I’m a fifth-year Computer Science student at the Institute of Technology of Cambodia, specializing in cybersecurity. My practical experience includes network security, firewall configuration, and web application testing.</p>
         <div class="actions"><a class="button" href="#portfolio">View Projects <span aria-hidden="true">↘</span></a><a class="button outline" href="/Sokhom-Panha-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
       </div>
       <figure class="portrait"><img src="/portrait.jpg" alt="Portrait of Sokhom Panha" width="680" height="874"><figcaption>Phnom Penh, Cambodia</figcaption></figure>
@@ -79,8 +79,8 @@ const labs = [
       </section>
       <section id="labs" class="section"><h2>Security labs</h2><div class="pairs"><article v-for="lab in labs" :key="lab.title"><a :href="lab.image"><img class="lab-image" :src="lab.image" :alt="lab.alt"></a><p class="eyebrow">{{ lab.setting }}</p><h3>{{ lab.title }}</h3><p>{{ lab.text }}</p></article></div></section>
       <section id="education" class="section split">
-        <h2>Education</h2><article><p class="eyebrow">2023–present · Expected graduation 2027</p>
-          <h3>Bachelor of Engineering in Computer Science</h3><p class="org">Institute of Technology of Cambodia · Phnom Penh</p>
+        <h2>Education</h2><article><p class="eyebrow">Year 5 of 5 · 2023–present · Expected graduation 2027</p>
+          <h3>Bachelor of Engineering in Computer Science</h3><p class="org">GIC department · Institute of Technology of Cambodia · Phnom Penh</p>
           <p>Specializing in cybersecurity, with coursework in network security, ethical hacking, cryptography, and secure software development.</p>
         </article>
       </section>

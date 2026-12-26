@@ -4,7 +4,7 @@
       <div class="section-header reveal" ref="headerRef">
         <h2 class="section-title">About Me</h2>
         <div class="section-underline"></div>
-        <p class="section-subtitle">4th-year Cybersecurity student at ITC, passionate about ethical hacking and web security.</p>
+        <p class="section-subtitle">fifth-year Cybersecurity student at ITC, passionate about ethical hacking and web security.</p>
       </div>
 
       <div class="about-grid">
@@ -19,8 +19,8 @@
         <div class="about-content reveal reveal-delay-1" ref="contentRef">
           <h3 class="about-heading">Cybersecurity Student &amp; Aspiring Penetration Tester</h3>
           <p class="about-text">
-            I'm Sokhom Panha, a 4th-year Computer Science student specializing in Cybersecurity
-            at the Institute of Technology of Cambodia (ITC). I'm passionate about ethical hacking,
+            I'm Sokhom Panha, a fifth-year Computer Science student specializing in Cybersecurity
+            in the GIC department at the Institute of Technology of Cambodia (ITC). I'm passionate about ethical hacking,
             web application security, and understanding how systems can be exploited — so they can be better defended.
           </p>
           <p class="about-text">
@@ -34,7 +34,7 @@
 
           <div class="about-stats">
             <div class="about-stat">
-              <span class="about-stat-number">4th</span>
+              <span class="about-stat-number">5th</span>
               <span class="about-stat-label">Year (of 5)</span>
             </div>
             <div class="about-stat">
