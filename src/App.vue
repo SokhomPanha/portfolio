@@ -37,7 +37,11 @@ const labs = [
       <div><p class="eyebrow"><span class="dot"></span> Cybersecurity portfolio</p>
         <h1>Sokhom <em>Panha</em></h1>
         <p class="lede">I’m a fifth-year Computer Science student at the Institute of Technology of Cambodia, specializing in cybersecurity. My practical experience includes network security, firewall configuration, and web application testing.</p>
-        <div class="actions"><a class="button" href="#portfolio">View Projects <span aria-hidden="true">↘</span></a><a class="button outline" href="/Sokhom-Panha-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
+        <div class="actions">
+          <a class="button" href="#portfolio">View Projects <span aria-hidden="true">↘</span></a>
+          <a class="button outline" href="/Sokhom-Panha-CV.pdf" target="_blank" rel="noopener" aria-label="View CV (PDF, opens in a new tab)">View CV <span aria-hidden="true">↗</span></a>
+          <a class="button outline" href="/Sokhom-Panha-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
       <figure class="portrait"><img src="/portrait.jpg" alt="Portrait of Sokhom Panha" width="680" height="874"><figcaption>Phnom Penh, Cambodia</figcaption></figure>
     </div></section>
