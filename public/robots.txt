@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sokhom-panha-portfolio.vercel.app/sitemap.xml

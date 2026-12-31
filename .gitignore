@@ -1,1 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
 recovery-before-0453bb0/
+
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+*.log
