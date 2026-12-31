@@ -1,356 +1,54 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sokhom Panha - CV</title>
-  <style>
-    :root {
-      --primary: #149DDD;
-      --primary-dark: #1a3a3a;
-      --text: #2c3e50;
-      --text-light: #6c757d;
-      --bg: #ffffff;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      color: var(--text);
-      background: #f5f6fa;
-      line-height: 1.6;
-      padding: 40px 20px;
-    }
-    .cv {
-      max-width: 900px;
-      margin: 0 auto;
-      background: var(--bg);
-      box-shadow: 0 4px 24px rgba(0,0,0,0.1);
-    }
-    .cv-header {
-      background: #fff;
-      color: var(--text);
-      padding: 40px 50px 0;
-      display: flex;
-      align-items: center;
-      gap: 30px;
-    }
-    .cv-header-left {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-    .cv-avatar {
-      width: 100px;
-      height: 100px;
-      border-radius: 50%;
-      overflow: hidden;
-      flex-shrink: 0;
-      border: 3px solid var(--primary);
-    }
-    .cv-avatar img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .cv-header-info h1 {
-      font-size: 32px;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 4px;
-    }
-    .cv-header-info .title {
-      font-size: 16px;
-      color: var(--primary);
-      margin-bottom: 8px;
-    }
-    .cv-body { padding: 40px 50px; }
-    .section { margin-bottom: 24px; }
-    .section-title {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--primary-dark);
-      border-bottom: 2px solid var(--primary);
-      padding-bottom: 6px;
-      margin-bottom: 12px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-    .contact-line {
-      font-size: 13px;
-      color: var(--text);
-      margin-bottom: 4px;
-    }
-    .contact-line a {
-      color: var(--primary);
-      text-decoration: none;
-    }
-    .contact-line a:hover {
-      text-decoration: underline;
-    }
-    .objective-text {
-      font-size: 14px;
-      color: var(--text);
-      line-height: 1.7;
-    }
-    .edu-item {
-      margin-bottom: 4px;
-    }
-    .edu-item h3 {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--primary-dark);
-    }
-    .edu-item .edu-meta {
-      font-size: 13px;
-      color: var(--text-light);
-    }
-    .skills-category {
-      margin-bottom: 14px;
-    }
-    .skills-category h4 {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--primary-dark);
-      margin-bottom: 6px;
-    }
-    .skills-list {
-      list-style: none;
-      padding-left: 0;
-    }
-    .skills-list li {
-      font-size: 13px;
-      padding-left: 16px;
-      position: relative;
-      margin-bottom: 3px;
-      color: var(--text);
-    }
-    .skills-list li::before {
-      content: '\2022';
-      position: absolute;
-      left: 0;
-      color: var(--primary);
-      font-weight: 700;
-    }
-    .lang-item {
-      font-size: 13px;
-      padding: 3px 0;
-    }
-    .lang-item span { color: var(--text); }
-    .lang-item .level { color: var(--text-light); }
-    .exp-item {
-      margin-bottom: 16px;
-    }
-    .exp-item h3 {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--primary-dark);
-    }
-    .exp-item .exp-meta {
-      font-size: 13px;
-      color: var(--text-light);
-      margin-bottom: 4px;
-    }
-    .exp-item ul {
-      list-style: none;
-      padding-left: 0;
-    }
-    .exp-item ul li {
-      font-size: 13px;
-      padding-left: 16px;
-      position: relative;
-      margin-bottom: 3px;
-    }
-    .exp-item ul li::before {
-      content: '\2022';
-      position: absolute;
-      left: 0;
-      color: var(--primary);
-      font-weight: 700;
-    }
-    .soft-skills-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px 40px;
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-    .soft-skills-list li {
-      font-size: 13px;
-      padding-left: 20px;
-      position: relative;
-      line-height: 1.5;
-    }
-    .soft-skills-list li::before {
-      content: '\2022';
-      position: absolute;
-      left: 4px;
-      color: var(--primary);
-      font-weight: 700;
-    }
-    .btn-print {
-      display: inline-block;
-      padding: 10px 24px;
-      background: var(--primary);
-      color: #fff;
-      border: none;
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      margin-top: 20px;
-      transition: background 0.2s;
-    }
-    .btn-print:hover { background: #1177a8; }
-    @media print {
-      body { padding: 0; background: #fff; }
-      .cv { box-shadow: none; }
-      .btn-print { display: none; }
-    }
-    @media (max-width: 768px) {
-      .cv-header { flex-direction: column; text-align: center; padding: 30px; }
-      .cv-body { padding: 30px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="cv">
-      <div class="cv-header">
-      <div class="cv-header-left">
-        <div class="cv-avatar">
-          <img src="myphoto.jpg" alt="Sokhom Panha" />
-        </div>
-      </div>
-      <div class="cv-header-info">
-        <h1>SOKHOM PANHA</h1>
-        <div class="title">Cybersecurity Student &bull; Penetration Testing Intern Applicant</div>
-      </div>
-    </div>
-    <div class="cv-body">
-      <div class="section">
-        <div class="section-title">Personal Information</div>
-        <div class="contact-line"><strong>Email:</strong> sokhompanha70@gmail.com</div>
-        <div class="contact-line"><strong>Phone:</strong> 093 596 906</div>
-        <div class="contact-line"><strong>Location:</strong> Street 596, Phnom Penh</div>
-        <div class="contact-line"><strong>GitHub:</strong> <a href="https://github.com/sokhompanha" target="_blank">github.com/sokhompanha</a></div>
-        <div class="contact-line"><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/sokhompanha" target="_blank">linkedin.com/in/sokhompanha</a></div>
-        <div class="contact-line"><strong>Portfolio:</strong> <a href="https://sokhom-panha-portfolio.vercel.app/" target="_blank">https://sokhom-panha-portfolio.vercel.app/</a></div>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Objective</div>
-        <p class="objective-text">
-          Motivated 4th-year Computer Science student (Year 4 of 5) specializing in Cybersecurity
-          at the Institute of Technology of Cambodia, seeking a Penetration Testing internship
-          starting July 1, 2026. Passionate about ethical hacking, web application security,
-          and identifying vulnerabilities to help organizations strengthen their defenses.
-        </p>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Education</div>
-        <div class="edu-item">
-          <h3>Institute of Technology of Cambodia (ITC) &mdash; Phnom Penh, Cambodia</h3>
-          <div class="edu-meta">Bachelor of Engineering in Computer Science &bull; Specialization: Cybersecurity &bull; Year 4 of 5 &bull; Expected Graduation: 2027</div>
-        </div>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Technical Skills</div>
-
-        <div class="skills-category">
-          <h4>Cybersecurity Tools:</h4>
-          <ul class="skills-list">
-            <li>Burp Suite &mdash; web application security testing and vulnerability scanning</li>
-            <li>Kali Linux &mdash; familiarity with the penetration testing OS and its core toolset</li>
-            <li>Wireshark &mdash; network traffic analysis and packet inspection</li>
-            <li>Nmap &mdash; network discovery and port scanning</li>
-          </ul>
-        </div>
-
-        <div class="skills-category">
-          <h4>Development Skills:</h4>
-          <ul class="skills-list">
-            <li>Frontend: Vue.js &mdash; building interactive web interfaces</li>
-            <li>Backend: NestJS &mdash; RESTful API development</li>
-          </ul>
-        </div>
-
-
-      </div>
-
-      <div class="section">
-        <div class="section-title">Languages</div>
-        <div class="lang-item">Khmer &mdash; <span class="level">Native</span></div>
-        <div class="lang-item">English &mdash; <span class="level">Upper Intermediate (completed IEAP program at Pannasastra University of Cambodia)</span></div>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Projects &amp; Lab Experience</div>
-
-        <div class="exp-item">
-          <h3>ITC Bank Security Lab</h3>
-          <div class="exp-meta">Hands-on penetration testing lab &bull; Institute of Technology of Cambodia</div>
-          <ul>
-            <li>Conducted simulated attacks on a banking web application in a controlled lab setting</li>
-            <li>Practiced identifying and exploiting common web vulnerabilities</li>
-            <li>Documented findings and proposed remediation strategies</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <h3>OWASP Juice Shop Challenges</h3>
-          <div class="exp-meta"></div>
-          <ul>
-            <li>Completed OWASP Juice Shop challenges covering the OWASP Top 10 vulnerabilities</li>
-            <li>Practiced SQL Injection, Cross-Site Scripting (XSS), Broken Authentication, and IDOR</li>
-            <li>Used Burp Suite to intercept and manipulate HTTP requests during testing</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <h3>Comic Store</h3>
-          <div class="exp-meta">E-commerce frontend web application &bull; Vue.js</div>
-          <ul>
-            <li>Built a responsive e-commerce frontend with Vue.js featuring product browsing and shopping cart</li>
-            <li>Implemented interactive UI components and state management for cart operations</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <h3>Portfolio Website</h3>
-          <div class="exp-meta">Personal portfolio &bull; Vue.js &amp; NestJS</div>
-          <ul>
-            <li>Developed a responsive portfolio site with Vue.js frontend and NestJS backend</li>
-            <li>Implemented scroll animations, typing effect, and contact API integration</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <h3>Nearme Social</h3>
-          <div class="exp-meta">Social media platform &bull; Vue.js &amp; NestJS</div>
-          <ul>
-            <li>Built a social media platform using Vue.js frontend and NestJS backend</li>
-            <li>Enables users to connect with people nearby, share posts, and interact with their community</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Skills</div>
-        <ul class="soft-skills-list">
-          <li>Strong Communication and Interpersonal Skills</li>
-          <li>Good at Teamwork and Collaboration Skills</li>
-          <li>Highly Adaptable and Quick Learner</li>
-          <li>Effective Time Management and Organization Skills</li>
-        </ul>
-      </div>
-
-      <div style="text-align:center;">
-        <button class="btn-print" onclick="window.print()">Print / Save as PDF</button>
-      </div>
-    </div>
-  </div>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sokhom Panha | Curriculum vitae</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e5e8ec;color:#172b3d;font:11pt/1.48 Arial,sans-serif}
+.sheet{width:210mm;min-height:297mm;margin:auto;background:white;display:flex;flex-direction:column}
+header{background:#205584;color:white;display:flex;align-items:center;justify-content:space-between;padding:8mm 12mm;gap:5mm}
+h1{font: bold 34pt Georgia,serif;letter-spacing:-.05em;margin:0}
+header p{font-size:13pt;margin:2mm 0}
+img{width:32mm;height:32mm;border:1mm solid #dcecf2;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.columns{display:grid;grid-template-columns:61mm 1fr;flex:1}
+aside{background:#1d3548;color:white;padding:9mm 6mm 10mm 9mm;font-size:10pt}
+main{padding:7mm}
+h2{font: bold 14pt Georgia,serif;color:#205584;border-bottom:1px solid #cbd6df;padding-bottom:1.4mm;margin:0 0 2.5mm}
+h2 .emoji{font:0.85em "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif}
+aside h2{color:#fff;border-color:#7590a3}
+h3{font-size:11.4pt;line-height:1.25;margin:0 0 1.2mm}
+p{margin:0 0 2.2mm}
+section+section{margin-top:3.5mm}
+.solo{margin-top:2.5mm}
+.solo p{font:10pt/1.5 "Liberation Sans Narrow","Arial Narrow",Arial,sans-serif}
+.meta{color:#375871;font-weight:bold;font-size:10pt}
+ul{padding-left:4.5mm;margin:2mm 0 0}
+li+li{margin-top:.8mm}
+a{color:inherit;text-underline-offset:2px;overflow-wrap:anywhere}
+aside p:last-child,main p:last-child{margin-bottom:0}
+.controls{text-align:center;padding:1rem}
+@page{size:A4;margin:0}
+@media print{body{background:white}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.controls{display:none}}
+@media screen and (max-width:800px){.sheet{width:100%;min-height:0}.columns{grid-template-columns:minmax(180px,32%) 1fr}aside,main,header{padding:1.4rem}}
+@media screen and (max-width:580px){.columns{display:flex;flex-direction:column}main{order:-1}h1{font-size:25pt}img{width:22mm;height:22mm}}
+</style></head><body>
+<div class="sheet"><header><div><h1>Sokhom Panha</h1><p>Cybersecurity student · Network security</p></div><img src="portrait.jpg" alt="Portrait of Sokhom Panha"></header>
+<div class="columns"><aside>
+<section><h2><span aria-hidden="true" class="emoji">📬</span> Contact</h2><p>Phnom Penh, Cambodia</p><p><a href="mailto:sokhompanha70@gmail.com">sokhompanha70@gmail.com</a></p><p><a href="tel:+85593596906">093 596 906</a></p><p><a href="https://github.com/SokhomPanha">github.com/SokhomPanha</a></p><p><a href="https://sokhom-panha-portfolio.vercel.app/">Portfolio website</a></p></section>
+<section><h2><span aria-hidden="true" class="emoji">🛠️</span> Technical skills</h2><p><b>Networking</b><br>FortiGate, MikroTik Hotspot, EVE-NG, Huawei O3</p><p><b>Security testing</b><br>Burp Suite, Wireshark, Nmap, Kali Linux</p><p><b>Development</b><br>Vue.js, NestJS, REST APIs, OpenAPI</p></section>
+<section><h2><span aria-hidden="true" class="emoji">🌐</span> Languages</h2><p>Khmer · Native<br>English</p></section>
+<section><h2><span aria-hidden="true" class="emoji">🏅</span> Recognition &amp; training</h2><p><b>Cyber Arena 2026</b><br>Certificate of Recognition, Team SABER · August 2026</p><p><b>IEAP English Program</b><br>Completed Intensive English for Academic Purposes at Pannasastra University of Cambodia · 2024</p></section>
+</aside><main>
+<section><h2><span aria-hidden="true" class="emoji">👤</span> Profile</h2><p>Fifth-year Computer Science student at the Institute of Technology of Cambodia, specializing in cybersecurity, with hands-on experience in firewall configuration and wireless network testing.</p></section>
+<section><h2><span aria-hidden="true" class="emoji">💼</span> Professional experience</h2>
+<h3>Network Security &amp; Penetration Testing Intern</h3>
+<p class="meta">Proxy Solution Co., Ltd. | July 6–30, 2026</p>
+<ul><li>Configured enterprise network devices, managed FortiGate firewall policies, and simulated network topologies in EVE-NG.</li><li>Planned wireless access point placement using Huawei O3.</li></ul>
+<div class="solo"><h3>Secure Wireless Network and Wi-Fi Hotspot Automation</h3><p>Built a secure wireless network simulation with FortiGate and MikroTik Hotspot automation in EVE-NG.</p></div>
+</section>
+<section><h2><span aria-hidden="true" class="emoji">🎓</span> Education</h2><h3>Bachelor of Engineering in Computer Science</h3><p>GIC department · Institute of Technology of Cambodia<br>Year 5 of 5 · 2023–present · Expected graduation 2027</p></section>
+<section><h2><span aria-hidden="true" class="emoji">📁</span> Project Experience</h2>
+<ul>
+<li><strong>K-ID — Khmer Name Matching Service:</strong> Represented a five-member team, defined API and security requirements, and automated matching tests.</li>
+<li><strong>ITC Bank Security Lab &amp; OWASP Juice Shop (2025):</strong> Tested access controls and input validation with Burp Suite.</li>
+<li><strong><a href="https://sokhom-panha-portfolio.vercel.app/#development">Comic Store, Portfolio Website</a> &amp; <a href="https://sokhom-panha-portfolio.vercel.app/#portfolio">NearMe Social</a>:</strong> Built a Vue.js storefront, a personal portfolio, and a social app.</li>
+</ul></section>
+</main></div></div><div class="controls"><a href="/Sokhom-Panha-CV.pdf" download>Download CV (PDF)</a></div></body></html>
